@@ -1,6 +1,5 @@
-- Dev(eloper,ops)
-- Telegram: @mhsn_root 
-- Email: mohsen.parandvar@yahoo.com
+- Developer
+- Linux Geek
 
 <!---
 MohsenParandvar/MohsenParandvar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
